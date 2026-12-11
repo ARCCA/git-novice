@@ -27,13 +27,13 @@ life_cycle: 'stable'
 license: 'CC-BY 4.0'
 
 # Link to the source repository for this lesson
-source: 'https://github.com/swcarpentry/git-novice'
+source: 'https://github.com/einonm/git-novice'
 
 # Default branch of your lesson
 branch: 'main'
 
 # Who to contact if there are any issues
-contact: 'team@carpentries.org'
+contact: 'arcca-help@cardiff.ac.uk'
 
 # Navigation ------------------------------------------------
 #
@@ -89,6 +89,6 @@ profiles:
 # sandpaper and varnish versions) should live
 
 
-url: 'https://swcarpentry.github.io/git-novice'
-analytics: carpentries
-lang: en
+#url: 'https://swcarpentry.github.io/git-novice'
+#analytics: carpentries
+#lang: en
